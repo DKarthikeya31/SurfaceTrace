@@ -1,6 +1,6 @@
 # SurfaceTrace: Attack Surface and Third-Party Risk Monitoring for Bank-Scale Environments
 
-**Problems**
+**Problem**
 
 A bank's internet-facing footprint changes every week: new subdomains, cloud buckets, APIs, SaaS tools and vendor scripts. Security teams usually track this in spreadsheets, so forgotten assets and unmonitored vendors are found late. Most scanners also output long lists sorted by CVSS alone, which doesn't tell the team what to fix first.
 
